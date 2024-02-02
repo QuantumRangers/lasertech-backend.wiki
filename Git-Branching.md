@@ -1,4 +1,3 @@
-# Git Branching
 [`dev`](https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/tree/dev) is the default branch for the project and the one you start in when you clone the project.
 
 For contributing, [`main`](https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/tree/main) is not too important, but it is the version of the project that will be deployed on heroku. All changes on dev will be merged into main when we want to update the deployment.
