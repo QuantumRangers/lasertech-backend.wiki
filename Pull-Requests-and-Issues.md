@@ -18,6 +18,10 @@ After adding a PR and a title/description, You can request one person to 'Review
 
 <img width="315" alt="Screenshot 2024-02-01 at 14 49 27" src="https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/assets/55371720/b65b5120-d291-4235-9f83-b4658c17cd91">
 
+### Linking/Closing an Issue
+
+Adding "Closes #4" to the description will link the Pull Request to the issue with that reference. In this case, issue [#4 - Sample Issue](https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/issues/4)
+
 ### Getting Code Reviews
 
 The code reviewer will look through the code and offer any suggestions and constructive feedback. After any discussion the author can make changes and send it back to the reviewer for approval.
