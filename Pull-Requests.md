@@ -1,4 +1,3 @@
-# Pull Requests
 A request to merge your feature branch into the dev branch. You can add a pull request ([/pulls](https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/pulls)) and select your branch to merge into dev.
 
 <img width="481" alt="Screenshot 2024-02-01 at 14 47 22" src="https://github.com/QuantumRangers-SE-Team-10/lasertech-backend/assets/55371720/be7cbe36-0548-48f0-b4d6-90958870f451">
