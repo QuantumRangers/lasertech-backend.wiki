@@ -25,4 +25,4 @@ The code reviewer will look through the code and offer any suggestions. After an
 
 For our project, any person can be a code reviewer. It's mostly just up to who is familiar with that area (don't need to be an expert, that's the author) and available.
 
-Once the PR is approved, the reviewer will merge it into dev.
+Once the PR is approved, the reviewer will merge it into dev through the GitHub UI. As long as there is no warning for a merge conflict, it's pretty much just 1 click.
